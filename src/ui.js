@@ -1,6 +1,39 @@
 // App text in the built-in languages: English | Danish | German | Spanish | French
 const UI_LANGS=['da','de','es','fr'];
-const UI=`Iron plate|Jernskive|Eisenscheibe|Disco de hierro|Disque en fonte
+const UI=`Your own way|På din egen måde|Auf deine Art|A tu manera|À ta façon
+Forget the plan and write down what you lifted, with your own exercises, sets, reps and notes.|Glem planen, og skriv, hvad du løftede, med dine egne øvelser, sæt, gentagelser og noter.|Vergiss den Plan und schreib auf, was du gehoben hast, mit eigenen Übungen, Sätzen, Wiederholungen und Notizen.|Olvida el plan y anota lo que levantaste, con tus ejercicios, series, repeticiones y notas.|Oublie le plan et note ce que tu as soulevé, avec tes exercices, séries, répétitions et notes.
+Start empty workout|Start tom træning|Leeres Training starten|Empezar entreno vacío|Commencer une séance vide
+Add a past workout|Tilføj en tidligere træning|Früheres Training eintragen|Añadir un entreno pasado|Ajouter une séance passée
+Past workout|Tidligere træning|Früheres Training|Entreno pasado|Séance passée
+Edit workout|Rediger træning|Training bearbeiten|Editar entreno|Modifier la séance
+Write what you lifted. Sets without reps are left out.|Skriv, hvad du løftede. Sæt uden gentagelser kommer ikke med.|Schreib auf, was du gehoben hast. Sätze ohne Wiederholungen werden weggelassen.|Escribe lo que levantaste. Las series sin repeticiones no se guardan.|Note ce que tu as soulevé. Les séries sans répétitions sont ignorées.
+Cancel|Annuller|Abbrechen|Cancelar|Annuler
+Save workout|Gem træning|Training speichern|Guardar entreno|Enregistrer la séance
+Notes|Noter|Notizen|Notas|Notes
+Your last note|Din seneste note|Deine letzte Notiz|Tu última nota|Ta dernière note
+Felt easy, seat on #, go heavier next time|Føltes let, sæde på #, tungere næste gang|Ging leicht, Sitz auf #, nächstes Mal schwerer|Fácil, asiento en #, más peso la próxima|Facile, siège sur #, plus lourd la prochaine fois
+Add more|Tilføj mere|Mehr hinzufügen|Añadir más|Ajouter autre chose
+What did you train?|Hvad trænede du?|Was hast du trainiert?|¿Qué entrenaste?|Qu’as-tu travaillé ?
+Write it as text|Skriv det som tekst|Als Text schreiben|Escribirlo como texto|L’écrire en texte
+Notes for the whole workout|Noter til hele træningen|Notizen zum ganzen Training|Notas de todo el entreno|Notes pour toute la séance
+Slept badly, but good energy|Sov dårligt, men god energi|Schlecht geschlafen, aber viel Energie|Dormí mal, pero con energía|Mal dormi, mais bonne énergie
+Search, or write your own|Søg, eller skriv din egen|Suchen oder eigene schreiben|Busca o escribe el tuyo|Cherche ou écris le tien
+Add my own:|Tilføj min egen:|Eigene hinzufügen:|Añadir el mío:|Ajouter le mien :
+You’ve done before|Du har lavet før|Schon gemacht|Ya los has hecho|Déjà faits
+One exercise per line|Én øvelse pr. linje|Eine Übung pro Zeile|Un ejercicio por línea|Un exercice par ligne
+Write #x# for # sets of # reps, or #x# for # kg and # reps. Words at the end are saved as a note. You can correct everything afterwards.|Skriv #x# for # sæt med # gentagelser, eller #x# for # kg og # gentagelser. Ord til sidst gemmes som en note. Du kan rette det hele bagefter.|Schreib #x# für # Sätze mit # Wiederholungen oder #x# für # kg und # Wiederholungen. Wörter am Ende werden als Notiz gespeichert. Du kannst danach alles ändern.|Escribe #x# para # series de # repeticiones, o #x# para # kg y # repeticiones. Las palabras del final se guardan como nota. Luego puedes corregirlo todo.|Écris #x# pour # séries de # répétitions, ou #x# pour # kg et # répétitions. Les mots à la fin sont gardés en note. Tu peux tout corriger ensuite.
+Write #x# for # sets of # reps, or #x# for # lb and # reps. Words at the end are saved as a note. You can correct everything afterwards.|Skriv #x# for # sæt med # gentagelser, eller #x# for # lb og # gentagelser. Ord til sidst gemmes som en note. Du kan rette det hele bagefter.|Schreib #x# für # Sätze mit # Wiederholungen oder #x# für # lb und # Wiederholungen. Wörter am Ende werden als Notiz gespeichert. Du kannst danach alles ändern.|Escribe #x# para # series de # repeticiones, o #x# para # lb y # repeticiones. Las palabras del final se guardan como nota. Luego puedes corregirlo todo.|Écris #x# pour # séries de # répétitions, ou #x# pour # lb et # répétitions. Les mots à la fin sont gardés en note. Tu peux tout corriger ensuite.
+Add to workout|Tilføj til træningen|Zum Training hinzufügen|Añadir al entreno|Ajouter à la séance
+# exercises added|# øvelser tilføjet|# Übungen hinzugefügt|# ejercicios añadidos|# exercices ajoutés
+Write at least one exercise first.|Skriv mindst én øvelse først.|Schreib zuerst mindestens eine Übung.|Escribe primero al menos un ejercicio.|Écris d’abord au moins un exercice.
+Edit sets and notes|Rediger sæt og noter|Sätze und Notizen bearbeiten|Editar series y notas|Modifier séries et notes
+Some sets are empty. Only sets you ticked or filled in are saved.|Nogle sæt er tomme. Kun sæt, du har krydset af eller udfyldt, gemmes.|Einige Sätze sind leer. Nur abgehakte oder ausgefüllte Sätze werden gespeichert.|Hay series vacías. Solo se guardan las marcadas o rellenadas.|Certaines séries sont vides. Seules les séries cochées ou remplies sont enregistrées.
+Finish the workout you have open first.|Afslut først den træning, du har åben.|Beende zuerst dein offenes Training.|Termina primero el entreno que tienes abierto.|Termine d’abord la séance en cours.
+Changes discarded|Ændringer kasseret|Änderungen verworfen|Cambios descartados|Modifications abandonnées
+Write the reps for at least one set first.|Skriv gentagelserne for mindst ét sæt først.|Trage zuerst bei mindestens einem Satz die Wiederholungen ein.|Escribe primero las repeticiones de al menos una serie.|Note d’abord les répétitions d’au moins une série.
+Check the date.|Tjek datoen.|Prüfe das Datum.|Revisa la fecha.|Vérifie la date.
+Remove set #|Fjern sæt #|Satz # entfernen|Quitar serie #|Retirer la série #
+Iron plate|Jernskive|Eisenscheibe|Disco de hierro|Disque en fonte
 Steel plate|Stålskive|Stahlscheibe|Disco de acero|Disque en acier
 Blue plate|Blå skive|Blaue Scheibe|Disco azul|Disque bleu
 Red plate|Rød skive|Rote Scheibe|Disco rojo|Disque rouge

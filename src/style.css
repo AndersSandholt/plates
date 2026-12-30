@@ -114,3 +114,8 @@ figcaption{position:relative;margin-inline-end:34px;font-size:14px}figcaption b{
 .lab::before{clip-path:polygon(100% 74%,100% 100%,0 100%,0 94%)}.lab::after{clip-path:polygon(100% 73%,100% 74%,0 94%,0 93.400%)}
 .food::before{clip-path:polygon(0 58%,0 100%,58% 100%)}.food::after{clip-path:polygon(0 56.500%,0 57.300%,59% 100%,60.500% 100%)}
 .week::before{clip-path:polygon(100% 80%,100% 100%,0 100%,0 92%)}.week::after{clip-path:polygon(100% 79%,100% 80%,0 92%,0 91.400%)}
+
+/* notes */
+.memo{margin-top:8px}.memo textarea{resize:vertical;field-sizing:content;min-height:44px;max-height:240px;line-height:1.4}.lastn{background:#0c1a5e;padding:8px 12px;margin:8px 0;font-size:15px}.lastn b{display:block;font-size:13px;color:#b9caff}.nt{overflow-wrap:anywhere}.exn{display:block;margin-top:4px;color:#b9caff;font-size:15px}
+input[type=date]{appearance:none;-webkit-appearance:none;min-width:0}
+#toast{width:max-content}
