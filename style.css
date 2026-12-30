@@ -132,6 +132,9 @@ figcaption{position:relative;margin-inline-end:34px;font-size:14px}figcaption b{
 input[type=date]{appearance:none;-webkit-appearance:none;min-width:0}
 #toast{width:max-content}
 
+.set{grid-template-columns:18px minmax(0,1fr) minmax(0,1fr) 44px 48px;gap:8px}.pen{background:none}.pen svg{width:22px;height:22px;display:block;margin:auto;fill:none;stroke:#8fa3cf;stroke-width:2;stroke-linejoin:round}.set.ok .pen{background:none}.pen.has svg{stroke:#fff;fill:#1b48d6}
+.sn{display:block;width:calc(100% - 26px);margin:0 0 8px;margin-inline-start:26px;background:#0c1a5e;border-color:#3150c4}.lastn .nt{white-space:pre-line}small .nt{color:#b9caff}
+
 /* iPhone app: notch, home bar, four tabs, no accidental selection */
 #top{padding-top:calc(10px + env(safe-area-inset-top,0px))}body{padding-bottom:calc(76px + env(safe-area-inset-bottom,0px));-webkit-tap-highlight-color:transparent;overscroll-behavior-y:none}
 button,#nav{-webkit-user-select:none;user-select:none;touch-action:manipulation}

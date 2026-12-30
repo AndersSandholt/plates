@@ -1,6 +1,14 @@
 // App text in the built-in languages: English | Danish | German | Spanish | French
 const UI_LANGS=['da','de','es','fr'];
-const UI=`Your own way|På din egen måde|Auf deine Art|A tu manera|À ta façon
+const UI=`Set #|Sæt #|Satz #|Serie #|Série #
+Note for set #|Note til sæt #|Notiz zu Satz #|Nota de la serie #|Note pour la série #
+Note for this set|Note til dette sæt|Notiz zu diesem Satz|Nota de esta serie|Note pour cette série
+Write how many reps you did first.|Skriv først, hvor mange gentagelser du tog.|Trage zuerst deine Wiederholungen ein.|Escribe primero cuántas repeticiones hiciste.|Note d’abord combien de répétitions tu as faites.
+Write your time for this set first.|Skriv først din tid for sættet.|Trage zuerst deine Zeit für den Satz ein.|Escribe primero el tiempo de la serie.|Note d’abord ton temps pour la série.
+# × any|# × frit antal|# × beliebig|# × libre|# × libre
+any|frit|beliebig|libre|libre
+Leave reps empty if you want to do a different number each time.|Lad gentagelser stå tomt, hvis du vil tage et forskelligt antal hver gang.|Lass die Wiederholungen leer, wenn du jedes Mal unterschiedlich viele machen willst.|Deja las repeticiones vacías si quieres hacer un número distinto cada vez.|Laisse les répétitions vides si tu veux en faire un nombre différent à chaque fois.
+Your own way|På din egen måde|Auf deine Art|A tu manera|À ta façon
 Forget the plan and write down what you lifted, with your own exercises, sets, reps and notes.|Glem planen, og skriv, hvad du løftede, med dine egne øvelser, sæt, gentagelser og noter.|Vergiss den Plan und schreib auf, was du gehoben hast, mit eigenen Übungen, Sätzen, Wiederholungen und Notizen.|Olvida el plan y anota lo que levantaste, con tus ejercicios, series, repeticiones y notas.|Oublie le plan et note ce que tu as soulevé, avec tes exercices, séries, répétitions et notes.
 Start empty workout|Start tom træning|Leeres Training starten|Empezar entreno vacío|Commencer une séance vide
 Add a past workout|Tilføj en tidligere træning|Früheres Training eintragen|Añadir un entreno pasado|Ajouter une séance passée
