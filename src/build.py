@@ -11,7 +11,7 @@ wr('style.css',ff+rd('style.css')+'''
 /* iPhone app: notch, home bar, four tabs, no accidental selection */
 #top{padding-top:calc(10px + env(safe-area-inset-top,0px))}body{padding-bottom:calc(76px + env(safe-area-inset-bottom,0px));-webkit-tap-highlight-color:transparent;overscroll-behavior-y:none}
 button,#nav{-webkit-user-select:none;user-select:none;touch-action:manipulation}
-@media(max-width:859px){#nav{grid-template-columns:repeat(4,minmax(0,1fr))}#rest{bottom:calc(66px + env(safe-area-inset-bottom,0px))}#toast{bottom:calc(86px + env(safe-area-inset-bottom,0px))}#rest:not([hidden])~#toast{bottom:calc(136px + env(safe-area-inset-bottom,0px))}}
+@media(max-width:859px){#nav{grid-template-columns:repeat(4,minmax(0,1fr))}#toast{bottom:calc(86px + env(safe-area-inset-bottom,0px))}}
 ''')
 h=rd('index.html'); h=re.sub(r'<link rel="stylesheet" href="https://fonts[^>]*>\n','',h); h=re.sub(r'<meta name="claude:search"[^>]*>\n','',h)
 h=h.replace('claude-header','header').replace('initial-scale=1"','initial-scale=1,viewport-fit=cover"').replace('<title>Plates training and meals</title>','''<title>Plates</title>

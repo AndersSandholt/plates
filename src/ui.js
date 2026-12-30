@@ -1,13 +1,12 @@
 // App text in the built-in languages: English | Danish | German | Spanish | French
 const UI_LANGS=['da','de','es','fr'];
-const UI=`Set #|Sæt #|Satz #|Serie #|Série #
+const UI=`Started {}. Write your own weight and reps, and tick each set when it’s done.|Startet {}. Skriv selv din vægt og dine gentagelser, og kryds hvert sæt af, når det er gjort.|Gestartet {}. Trage Gewicht und Wiederholungen selbst ein und hake jeden Satz ab, wenn er fertig ist.|Empezaste a las {}. Escribe tu peso y tus repeticiones, y marca cada serie al terminarla.|Commencée à {}. Note ton poids et tes répétitions, et coche chaque série une fois faite.
+Sets and order|Sæt og rækkefølge|Sätze und Reihenfolge|Series y orden|Séries et ordre
+Set #|Sæt #|Satz #|Serie #|Série #
 Note for set #|Note til sæt #|Notiz zu Satz #|Nota de la serie #|Note pour la série #
 Note for this set|Note til dette sæt|Notiz zu diesem Satz|Nota de esta serie|Note pour cette série
 Write how many reps you did first.|Skriv først, hvor mange gentagelser du tog.|Trage zuerst deine Wiederholungen ein.|Escribe primero cuántas repeticiones hiciste.|Note d’abord combien de répétitions tu as faites.
 Write your time for this set first.|Skriv først din tid for sættet.|Trage zuerst deine Zeit für den Satz ein.|Escribe primero el tiempo de la serie.|Note d’abord ton temps pour la série.
-# × any|# × frit antal|# × beliebig|# × libre|# × libre
-any|frit|beliebig|libre|libre
-Leave reps empty if you want to do a different number each time.|Lad gentagelser stå tomt, hvis du vil tage et forskelligt antal hver gang.|Lass die Wiederholungen leer, wenn du jedes Mal unterschiedlich viele machen willst.|Deja las repeticiones vacías si quieres hacer un número distinto cada vez.|Laisse les répétitions vides si tu veux en faire un nombre différent à chaque fois.
 Your own way|På din egen måde|Auf deine Art|A tu manera|À ta façon
 Forget the plan and write down what you lifted, with your own exercises, sets, reps and notes.|Glem planen, og skriv, hvad du løftede, med dine egne øvelser, sæt, gentagelser og noter.|Vergiss den Plan und schreib auf, was du gehoben hast, mit eigenen Übungen, Sätzen, Wiederholungen und Notizen.|Olvida el plan y anota lo que levantaste, con tus ejercicios, series, repeticiones y notas.|Oublie le plan et note ce que tu as soulevé, avec tes exercices, séries, répétitions et notes.
 Start empty workout|Start tom træning|Leeres Training starten|Empezar entreno vacío|Commencer une séance vide
@@ -123,7 +122,6 @@ Barbell with four plates that fill as you train, eat and drink|Vægtstang med fi
 Rest day|Hviledag|Ruhetag|Día de descanso|Jour de repos
 Rest|Hvile|Pause|Descanso|Repos
 rest|hvile|Ruhetag|descanso|repos
-Rest #|Pause #|Pause #|Descanso #|Repos #
 Done|Færdig|Fertig|Hecho|Terminé
 {} done|{} færdig|{} erledigt|{} completado|{} terminé
 training|træning|Training|entreno|entraînement
@@ -346,7 +344,6 @@ Choose push, pull, legs, upper and lower, or one body part a day.|Vælg push, pu
 Choose a split|Vælg opdeling|Split wählen|Elegir rutina|Choisir un split
 Muscles grow between sessions. A walk or some easy stretching is plenty.|Musklerne vokser mellem træningerne. En gåtur eller let udstrækning er rigeligt.|Muskeln wachsen zwischen den Einheiten. Ein Spaziergang oder leichtes Dehnen reicht völlig.|Los músculos crecen entre sesiones. Un paseo o estirar un poco es suficiente.|Les muscles grandissent entre les séances. Une marche ou quelques étirements suffisent.
 Warm up for # minutes, then do one or two lighter sets before your first lift. Stop if you feel sharp pain, chest pain or dizziness.|Varm op i # minutter, og tag et eller to lettere sæt før dit første løft. Stop, hvis du får skarpe smerter, brystsmerter eller bliver svimmel.|Wärm dich # Minuten auf und mach ein bis zwei leichtere Sätze vor der ersten Übung. Hör auf bei stechendem Schmerz, Brustschmerz oder Schwindel.|Calienta # minutos y haz una o dos series más ligeras antes del primer ejercicio. Para si notas dolor agudo, dolor en el pecho o mareo.|Échauffe-toi # minutes, puis fais une ou deux séries légères avant le premier exercice. Arrête en cas de douleur vive, de douleur à la poitrine ou de vertige.
-rest # s|pause # s|Pause # s|descanso # s|repos # s
 Program type|Programtype|Programmart|Tipo de programa|Type de programme
 Push, pull, legs|Push, pull, ben|Push, Pull, Beine|Empuje, tirón, piernas|Push, pull, jambes
 Upper and lower body|Over- og underkrop|Ober- und Unterkörper|Torso y pierna|Haut et bas du corps
@@ -393,7 +390,6 @@ Add your own exercises|Tilføj dine egne øvelser|Eigene Übungen hinzufügen|A�
 My workout|Min træning|Mein Training|Mi entreno|Ma séance
 Search by exercise or muscle|Søg efter øvelse eller muskel|Nach Übung oder Muskel suchen|Buscar por ejercicio o músculo|Chercher un exercice ou un muscle
 Biceps, chest, squat|Biceps, bryst, squat|Bizeps, Brust, Kniebeuge|Bíceps, pecho, sentadilla|Biceps, pectoraux, squat
-Sets, reps and order|Sæt, gentagelser og rækkefølge|Sätze, Wiederholungen und Reihenfolge|Series, repeticiones y orden|Séries, répétitions et ordre
 Remove exercise|Fjern øvelse|Übung entfernen|Quitar ejercicio|Retirer l’exercice
 Exercise removed|Øvelse fjernet|Übung entfernt|Ejercicio quitado|Exercice retiré
 Exercise saved|Øvelse gemt|Übung gespeichert|Ejercicio guardado|Exercice enregistré
@@ -402,8 +398,6 @@ Add my own exercise|Tilføj min egen øvelse|Eigene Übung hinzufügen|Añadir m
 Your own exercises|Dine egne øvelser|Deine eigenen Übungen|Tus propios ejercicios|Tes propres exercices
 Muscles (optional)|Muskler (valgfrit)|Muskeln (optional)|Músculos (opcional)|Muscles (facultatif)
 Reps|Gentagelser|Wdh.|Reps|Reps
-Reps or time|Gentagelser eller tid|Wdh. oder Zeit|Reps o tiempo|Reps ou temps
-Rest, s|Pause, s|Pause, s|Descanso, s|Repos, s
 Trains the same thing|Træner det samme|Trainiert dasselbe|Entrena lo mismo|Travaille la même chose
 Other exercises|Andre øvelser|Andere Übungen|Otros ejercicios|Autres exercices
 Exercises|Øvelser|Übungen|Ejercicios|Exercices
@@ -413,19 +407,12 @@ Swap for|Byt til|Tauschen gegen|Cambiar por|Remplacer par
 Move up|Flyt op|Nach oben|Subir|Monter
 Give the exercise a name.|Giv øvelsen et navn.|Gib der Übung einen Namen.|Ponle nombre al ejercicio.|Donne un nom à l’exercice.
 Add an exercise first.|Tilføj en øvelse først.|Füge zuerst eine Übung hinzu.|Añade primero un ejercicio.|Ajoute d’abord un exercice.
-Started #. Tick each set to start the rest timer.|Startet #. Kryds hvert sæt af for at starte pausen.|Gestartet #. Hake jeden Satz ab, um die Pause zu starten.|Empezaste a las #. Marca cada serie para iniciar el descanso.|Commencée à #. Coche chaque série pour lancer le repos.
-Started {}. Tick each set to start the rest timer.|Startet {}. Kryds hvert sæt af for at starte pausen.|Gestartet {}. Hake jeden Satz ab, um die Pause zu starten.|Empezaste a las {}. Marca cada serie para iniciar el descanso.|Commencée à {}. Coche chaque série pour lancer le repos.
 Discard|Kassér|Verwerfen|Descartar|Abandonner
 Finish workout|Afslut træning|Training beenden|Terminar entreno|Terminer la séance
 Finish workout?|Afslut træning?|Training beenden?|¿Terminar entreno?|Terminer la séance ?
 Some sets aren’t ticked. Only ticked sets are saved.|Nogle sæt er ikke krydset af. Kun afkrydsede sæt gemmes.|Einige Sätze sind nicht abgehakt. Nur abgehakte werden gespeichert.|Hay series sin marcar. Solo se guardan las marcadas.|Certaines séries ne sont pas cochées. Seules les séries cochées sont enregistrées.
 Finish anyway|Afslut alligevel|Trotzdem beenden|Terminar igualmente|Terminer quand même
 Keep going|Fortsæt|Weitermachen|Seguir|Continuer
-First time: pick a weight you could lift # or # more times than asked.|Første gang: vælg en vægt, du kunne løfte # eller # gange mere end planlagt.|Erstes Mal: Nimm ein Gewicht, das du # oder # Mal öfter schaffen würdest.|Primera vez: elige un peso que podrías levantar # o # veces más de lo pedido.|Première fois : prends un poids que tu pourrais soulever # ou # fois de plus.
-Last time: {}. Aim for one more rep.|Sidst: {}. Gå efter én gentagelse mere.|Letztes Mal: {}. Versuch eine Wiederholung mehr.|La última vez: {}. Intenta una repetición más.|La dernière fois : {}. Vise une répétition de plus.
-Last time: {}. You hit the top of the range, so try # kg more.|Sidst: {}. Du nåede toppen, så prøv # kg mere.|Letztes Mal: {}. Du hast das Maximum erreicht, nimm # kg mehr.|La última vez: {}. Llegaste al máximo, prueba # kg más.|La dernière fois : {}. Tu as atteint le haut de la fourchette, essaie # kg de plus.
-Last time: {}. You hit the top of the range, so try # lb more.|Sidst: {}. Du nåede toppen, så prøv # lb mere.|Letztes Mal: {}. Du hast das Maximum erreicht, nimm # lb mehr.|La última vez: {}. Llegaste al máximo, prueba # lb más.|La dernière fois : {}. Tu as atteint le haut de la fourchette, essaie # lb de plus.
-Last time: {}. You hit the top of the range, so slow it down or pick a harder version.|Sidst: {}. Du nåede toppen, så gør det langsommere, eller vælg en sværere udgave.|Letztes Mal: {}. Du hast das Maximum erreicht, mach es langsamer oder wähle eine schwerere Variante.|La última vez: {}. Llegaste al máximo, hazlo más lento o elige una versión más difícil.|La dernière fois : {}. Tu as atteint le haut de la fourchette, ralentis ou choisis une version plus dure.
 Last time: {}|Sidst: {}|Letztes Mal: {}|La última vez: {}|La dernière fois : {}
 Minutes|Minutter|Minuten|Minutos|Minutes
 Seconds|Sekunder|Sekunden|Segundos|Secondes
@@ -436,8 +423,6 @@ Set # done|Sæt # klaret|Satz # fertig|Serie # hecha|Série # faite
 {} set # weight|{}, sæt #, vægt|{}, Satz #, Gewicht|{}, serie #, peso|{}, série #, poids
 {} set # reps|{}, sæt #, gentagelser|{}, Satz #, Wiederholungen|{}, serie #, repeticiones|{}, série #, répétitions
 {} set # time|{}, sæt #, tid|{}, Satz #, Zeit|{}, serie #, tiempo|{}, série #, temps
-Skip|Spring over|Überspringen|Saltar|Passer
-Rest over. Next set.|Pausen er slut. Næste sæt.|Pause vorbei. Nächster Satz.|Se acabó el descanso. Siguiente serie.|Repos terminé. Série suivante.
 Tick at least one set first, or discard the workout.|Kryds mindst ét sæt af først, eller kassér træningen.|Hake zuerst mindestens einen Satz ab oder verwirf das Training.|Marca al menos una serie, o descarta el entreno.|Coche d’abord au moins une série, ou abandonne la séance.
 Workout discarded|Træning kasseret|Training verworfen|Entreno descartado|Séance abandonnée
 Workout saved.|Træning gemt.|Training gespeichert.|Entreno guardado.|Séance enregistrée.
