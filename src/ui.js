@@ -1,6 +1,25 @@
 // App text in the built-in languages: English | Danish | German | Spanish | French
 const UI_LANGS=['da','de','es','fr'];
-const UI=`Move or back up my data|Flyt eller sikkerhedskopiér mine data|Meine Daten übertragen oder sichern|Mover o guardar una copia de mis datos|Transférer ou sauvegarder mes données
+const UI=`Iron plate|Jernskive|Eisenscheibe|Disco de hierro|Disque en fonte
+Steel plate|Stålskive|Stahlscheibe|Disco de acero|Disque en acier
+Blue plate|Blå skive|Blaue Scheibe|Disco azul|Disque bleu
+Red plate|Rød skive|Rote Scheibe|Disco rojo|Disque rouge
+Chrome plate|Kromskive|Chromscheibe|Disco cromado|Disque chromé
+{} at level #|{} på niveau #|{} ab Level #|{} en el nivel #|{} au niveau #
+Weight plate|Vægtskive|Hantelscheibe|Disco de pesas|Disque de musculation
+Weight plate with four rings that fill as you train, eat and drink|Vægtskive med fire ringe, der fyldes, når du træner, spiser og drikker|Hantelscheibe mit vier Ringen, die sich beim Trainieren, Essen und Trinken füllen|Disco con cuatro anillos que se llenan al entrenar, comer y beber|Disque avec quatre anneaux qui se remplissent quand tu t’entraînes, manges et bois
+Front and back of a body with today’s muscles lit up|Krop set forfra og bagfra, hvor dagens muskler lyser op|Körper von vorn und hinten mit den Muskeln des Tages|Cuerpo por delante y por detrás con los músculos del día iluminados|Corps de face et de dos avec les muscles du jour en évidence
+Dinner plate showing the day’s calories|Tallerken med dagens kalorier|Teller mit den Kalorien des Tages|Plato con las calorías del día|Assiette avec les calories du jour
+Medals|Medaljer|Medaillen|Medallas|Médailles
+Won|Vundet|Gewonnen|Ganada|Gagnée
+First workout|Første træning|Erstes Training|Primer entreno|Première séance
+First new best|Første rekord|Erste Bestleistung|Primer récord|Premier record
+# days in a row|# dage i træk|# Tage in Folge|# días seguidos|# jours d’affilée
+# workouts|# træninger|# Trainings|# entrenos|# séances
+# kg lifted|# kg løftet|# kg gehoben|# kg levantados|# kg soulevés
+# lb lifted|# lb løftet|# lb gehoben|# lb levantadas|# lb soulevées
+# of # sets|# af # sæt|# von # Sätzen|# de # series|# sur # séries
+Move or back up my data|Flyt eller sikkerhedskopiér mine data|Meine Daten übertragen oder sichern|Mover o guardar una copia de mis datos|Transférer ou sauvegarder mes données
 Move or back up|Flyt eller sikkerhedskopiér|Übertragen oder sichern|Mover o copiar|Transférer ou sauvegarder
 Save a copy|Gem en kopi|Kopie sichern|Guardar una copia|Garder une copie
 Copy your plan, meals and logs as text. Paste it into Plates on another device, or keep it in Notes as a backup.|Kopiér din plan, måltider og registreringer som tekst. Sæt den ind i Plates på en anden enhed, eller gem den i Noter som backup.|Kopiere Plan, Mahlzeiten und Einträge als Text. Füge ihn in Plates auf einem anderen Gerät ein oder bewahre ihn in Notizen auf.|Copia tu plan, comidas y registros como texto. Pégalo en Plates en otro dispositivo o guárdalo en Notas como copia.|Copie ton plan, tes repas et tes données en texte. Colle-le dans Plates sur un autre appareil ou garde-le dans Notes.
